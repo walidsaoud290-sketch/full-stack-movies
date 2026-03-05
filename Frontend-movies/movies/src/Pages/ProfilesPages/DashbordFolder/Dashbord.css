@@ -1,0 +1,40 @@
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.custom-table thead {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    letter-spacing: 1px;
+}
+
+.custom-table th, 
+.custom-table td {
+    padding: 14px 18px;
+    text-align: center;
+}
+
+.custom-table tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: all 0.3s ease;
+}
+
+.custom-table tbody tr:hover {
+    background-color: #f4f6ff;
+    transform: scale(1.01);
+}
+
+.custom-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.custom-table th {
+    font-weight: 600;
+    font-size: 14px;
+}
